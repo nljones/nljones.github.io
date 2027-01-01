@@ -75,6 +75,9 @@ header {
 	border-bottom: 4px solid #C50003;
 	overflow: hidden
 }
+.thumbnail.hidden {
+	display: none;
+}
 .gallery .thumbnail h4 {
 	margin-top: 5px;
 	margin-bottom: 5px;
@@ -88,6 +91,26 @@ header {
 	color: #434343;
 	text-align: left;
 	padding-left: 20px;
+}
+.filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.filter-group strong {
+  margin-bottom: 0.25rem;
+}
+.filter-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
 }
 /* More info */
 .intro {

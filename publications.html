@@ -41,11 +41,97 @@
   <div class="text">
     <p>Follow these links to some of my published work or see my listings on <a href="http://orcid.org/0000-0002-0041-1593" target="_blank">ORCID</a>, <a href="http://www.scopus.com/authid/detail.url?authorId=57205383181" target="_blank">Scopus</a>, <a href="https://www.researchgate.net/profile/Nathaniel_Jones9" target="_blank">ResearchGate</a>, <a href="https://www.semanticscholar.org/author/Nathaniel-L.-Jones/1849264" target="_blank">Semantic Scholar</a>, <a href="https://www.webofscience.com/wos/author/record/1759938" target="_blank">Web of Science</a>, or <a href="https://scholar.google.com/citations?user=s8L7YzYAAAAJ" target="_blank">Google Scholar</a>.</p>
 	<p>If you would like to use an image or text from the sources below in your own work, please <a href="mailto:nathanieljon@gmail.com?subject=Request to use your work">email me</a>.</p>
+	
+	<!-- Filter by Topic -->
+	<div class="filters">
+		<div class="filter-group" data-filter-group="topics">
+		  <strong>Filter by topic</strong>
+		  <label><input type="checkbox" data-select-all checked> All</label>
+		  <label><input type="checkbox" value="vc" checked> Visual Comfort / Daylighting</label>
+		  <label><input type="checkbox" value="tc" checked> Thermal Comfort</label>
+		  <label><input type="checkbox" value="ac" checked> Acoustic Comfort</label>
+		  <label><input type="checkbox" value="ow" checked> Occupant Wellbeing</label>
+		  <label><input type="checkbox" value="em" checked> Energy Modeling</label>
+		  <label><input type="checkbox" value="cm" checked> Computational Methods</label>
+		  <label><input type="checkbox" value="hci" checked> Human-Computer Interaction</label>
+		  <label><input type="checkbox" value="mr" checked> Materials Rendering</label>
+		  <label><input type="checkbox" value="other" checked> Other</label>
+		</div>
+
+		<!-- Filter by Publication Type -->
+		<div class="filter-group" data-filter-group="formats">
+		  <strong>Filter by type</strong>
+		  <label><input type="checkbox" data-select-all checked> All</label>
+		  <label><input type="checkbox" value="ja" checked> Journal Articles</label>
+		  <label><input type="checkbox" value="cpa" checked> Conference Papers</label>
+		  <label><input type="checkbox" value="cpr" checked> Conference Presentations</label>
+		  <label><input type="checkbox" value="th" checked> Thesis</label>
+		  <label><input type="checkbox" value="news" checked> News Articles</label>
+		</div>
+	</div>
 
   </div>
   <!-- Stats Gallery Section -->
   <div class="gallery">
-    <div class="thumbnail"> <a href="publications/2022_Performance_Huddle_Thermal_Comfort.pdf" target="_blank"><img src="images/equity_small.jpg" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="tc ow" data-formats="ja">
+      <a href="images/cooling_blanket.png"><img src="images/cooling_blanket_small.png" alt="Click here for full-size image" class="cards"/></a>
+      <a href="https://doi.org/10.1016/j.buildenv.2025.113925" target="_blank">
+        <h4>A prototype cooling blanket for mitigating occupant overheating risk in a hot indoor environment: Modeling and assessments</h4></a>
+      <p class="tag">Journal Article, 2026</p>
+      <p class="text_column">Yilin Jiang, Kaiyu Sun, Sumanjeet Kaur, Nathaniel L Jones, Xintong Zhang, Hui Zhang, and Tianzhen Hong &bull;
+				Building and Environment &bull;
+				Volume 288, Article 113925 &bull;
+				January 15, 2026 &bull;
+				DOI: 10.1016/j.buildenv.2025.113925</p>
+    </div>
+    <div class="thumbnail" data-topics="mr" data-formats="cpa">
+      <a href="images/reflections.png"><img src="images/reflections_small.jpg" alt="Click here for full-size image" class="cards"/></a>
+      <a href="https://doi.org/10.26868/25222708.2025.1389" target="_blank">
+        <h4>Evaluating optical distortion in high performance glazing</h4></a>
+      <p class="tag">Conference Paper, 2025</p>
+      <p class="text_column">Nathaniel L. Jones, Isabelle Paparo, Shoichi Hayashi, and Markus Schulte &bull;
+				Building Simulation 2025: 19th IBPSA Conference &bull;
+				Brisbane &bull;
+				August 24-27, 2025 &bull;
+				DOI: 10.26868/25222708.2025.1389</p>
+    </div>
+    <div class="thumbnail" data-topics="em ow" data-formats="ja">
+      <a href="images/towards_hpb.png"><img src="images/towards_hpb_small.png" alt="Click here for full-size image" class="cards"/></a>
+      <a href="https://doi.org/10.1016/j.enbuild.2025.116367" target="_blank">
+        <h4>Towards high-performance buildings for thermal resilience and health</h4></a>
+      <p class="tag">Journal Article, 2025</p>
+      <p class="text_column">Yalin Lu, Nan Ma, Alpha Yacob Arsano, Nathan Brown, Jihoon Chung, Aysegul Demir Dilsiz, Bing Dong, Ellen Franconi, Xu Han, Zixin Jiang, Nathaniel L Jones, Mili Kyropoulou, Remy Mermelstein, Ulrike Passe, Tarek Rakha, Jialei Shen, Tarek Sherif, Qingqing Sun, Jordan Thompson, Zherui Wang, Youmin Xu, Yunyang Ye, and Xiang Zhang &bull;
+				Energy and Buildings &bull;
+				Volume 347, Article 116367 &bull;
+				November 15, 2025 &bull;
+				DOI: 10.1016/j.enbuild.2025.116367</p>
+    </div>
+    <div class="thumbnail" data-topics="cm vc" data-formats="ja">
+      <a href="images/window4fc.jpg"><img src="images/window4fc_small.jpg" alt="Click here for full-size image" class="cards"/></a>
+      <a href="https://doi.org/10.1080/23744731.2024.2324626" target="_blank">
+        <h4>Fast annual daylighting simulation and high dynamic range image processing using NumPy</h4></a>
+      <p class="tag">Journal Article, 2024</p>
+      <p class="text_column">Nathaniel L. Jones &bull;
+				Science and Technology for the Built Environment &bull;
+				Volume 30, Issue 4, Pages 327-340 &bull;
+				March 31, 2024 &bull;
+				DOI: 10.1080/23744731.2024.2324626</p>
+      <p class="text_column note">2022 Building Performance Analysis Conference and SimBuild</p>
+    </div>
+    <div class="thumbnail" data-topics="mr" data-formats="cpa">
+      <a href="images/lcpm.pdf"><img src="images/lcpm_small.jpg" alt="Click here for full-size image" class="cards"/></a>
+      <a href="https://doi.org/10.26868/25222708.2023.1380" target="_blank">
+        <h4>Low-cost photographic measurement of colour, specular reflectance, and roughness</h4></a>
+      <p class="tag">Conference Paper, 2023</p>
+      <p class="text_column">Nathaniel L. Jones, Arusha Nirvan, and Christoph F. Reinhart &bull;
+				18th International IBPSA Conference and Exhibition &bull;
+				Shanghai &bull;
+				September 4-6, 2023 &bull;
+				DOI: 10.26868/25222708.2023.1380</p>
+      <p class="text_column note"><a href="https://github.com/MITSustainableDesignLab/reflectometer" target="_blank">Visit GitHub repository</a></p>
+    </div>
+    <div class="thumbnail" data-topics="tc ow" data-formats="cpr">
+      <a href="publications/2022_Performance_Huddle_Thermal_Comfort.pdf" target="_blank"><img src="images/equity_small.jpg" alt="Click here for full-size image" class="cards"/></a>
       <a href="publications/2022_Performance_Huddle_Thermal_Comfort.pdf" target="_blank">
         <h4>Equity and thermal comfort</h4></a>
       <p class="tag">Keynote, 2022</p>
@@ -54,7 +140,8 @@
 				Virtual &bull;
 				October 21, 2022</p>
     </div>
-    <div class="thumbnail"> <a href="publications/2022_I2SL_G1_Jones.pdf" target="_blank"><img src="images/lab_hazard_small.jpg" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="tc ow" data-formats="cpr">
+      <a href="publications/2022_I2SL_G1_Jones.pdf" target="_blank"><img src="images/lab_hazard_small.jpg" alt="Click here for full-size image" class="cards"/></a>
       <a href="publications/2022_I2SL_G1_Jones.pdf" target="_blank">
         <h4>Lab hazard mitigation with user-centric CFD analysis</h4></a>
       <p class="tag">Conference Presentation, 2022</p>
@@ -63,8 +150,9 @@
 				Pittsburgh, Pennsylvania &bull;
 				October 16-19, 2022</p>
     </div>
-    <div class="thumbnail"> <a href="images/window4.jpg"><img src="images/window4_small.jpg" alt="Click here for full-size image" class="cards"/></a>
-	 <a href="https://doi.org/10.26868/25746308.2022.C002" target="_blank">
+    <div class="thumbnail" data-topics="cm vc" data-formats="cpa">
+      <a href="images/window4.jpg"><img src="images/window4_small.jpg" alt="Click here for full-size image" class="cards"/></a>
+	  <a href="https://doi.org/10.26868/25746308.2022.C002" target="_blank">
         <h4>Speeding up annual daylighting simulation using NumPy</h4></a>
       <p class="tag">Conference Paper, 2022</p>
       <p class="text_column">Nathaniel L. Jones &bull;
@@ -73,7 +161,8 @@
 				September 14-16, 2022 &bull;
 				DOI: 10.26868/25746308.2022.C002</p>
       <p class="text_column note"><a href="https://ashraem.confex.com/ashraem/bpa22/videogateway.cgi/id/40297?recordingid=40297" target="_blank">Watch presentation</a> (requires <a href="https://ashraem.confex.com/ashraem/bpa22/meetingapp.cgi" target="_blank">login</a>) or <a href="https://ashraem.confex.com/recording/ashraem/bpa22/mp3/20220900108/a6c79ec819e07253c47d779e86e003db/paper32650_1.mp3" target="_blank">audio</a></p>    </div>
-    <div class="thumbnail"> <a href="publications/DLC2022_Arup.pdf" target="_blank"><img src="images/iceberg_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="other" data-formats="cpr">
+      <a href="publications/DLC2022_Arup.pdf" target="_blank"><img src="images/iceberg_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="publications/DLC2022_Arup.pdf" target="_blank">
         <h4>Whose footprint is that? Embodied carbon and sustainable lighting design</h4></a>
       <p class="tag">Conference Presentation, 2022</p>
@@ -82,7 +171,8 @@
 				Boston, Massachusetts &bull;
 				May 24, 2022</p>
     </div>
-    <div class="thumbnail"> <a href="images/aerosol.jpg"><img src="images/aerosol_small.jpg" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="ow" data-formats="ja">
+      <a href="images/aerosol.jpg"><img src="images/aerosol_small.jpg" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://www.csemag.com/articles/engineering-mitigations-limit-infection-from-covid-19/" target="_blank">
         <h4>Engineering mitigations limit infection from COVID-19</h4></a>
       <p class="tag">Article, 2022</p>
@@ -90,7 +180,8 @@
 				Consulting-Specifying Engineer &bull;
 				January 24, 2022</p>
     </div>
-    <div class="thumbnail"> <a href="images/uvgi.png"><img src="images/uvgi_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm ow" data-formats="cpa">
+      <a href="images/uvgi.png"><img src="images/uvgi_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://doi.org/10.26868/25222708.2021.30858" target="_blank">
         <h4>Simulation of COVID-19 ultraviolet disinfection using coupled ray tracing and CFD</h4></a>
       <p class="tag">Conference Paper, 2021</p>
@@ -100,7 +191,8 @@
 				September 1-3, 2021 &bull;
 				DOI: 10.26868/25222708.2021.30858</p>
     </div>
-    <div class="thumbnail"> <a href="images/pop_comfort.png"><img src="images/pop_comfort_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="tc ow" data-formats="cpa">
+      <a href="images/pop_comfort.png"><img src="images/pop_comfort_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://doi.org/10.26868/25222708.2021.30601" target="_blank">
         <h4>Predicting thermal comfort for diverse populations</h4></a>
       <p class="tag">Conference Paper, 2021</p>
@@ -111,7 +203,8 @@
 				DOI: 10.26868/25222708.2021.30601</p>
       <p class="text_column note"><a href="https://comfort.arup.com/" target="_blank">Visit project website</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/glare_autonomy.pdf"><img src="images/glare_autonomy_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm vc" data-formats="cpa">
+      <a href="images/glare_autonomy.pdf"><img src="images/glare_autonomy_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://doi.org/10.26868/25222708.2019.210267" target="_blank">
         <h4>Fast climate-based glare analysis and spatial mapping</h4></a>
       <p class="tag">Conference Paper, 2019</p>
@@ -121,7 +214,8 @@
 				September 2-4, 2019 &bull;
 				DOI: 10.26868/25222708.2019.210267</p>
     </div>
-    <div class="thumbnail"> <a href="images/comfort_tool.png"><img src="images/comfort_tool_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="tc ow" data-formats="cpa">
+      <a href="images/comfort_tool.png"><img src="images/comfort_tool_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://doi.org/10.26868/25222708.2019.210875" target="_blank">
         <h4>Detailed thermal comfort analysis from preliminary to final design</h4></a>
       <p class="tag">Conference Paper, 2019</p>
@@ -132,7 +226,8 @@
 				DOI: 10.26868/25222708.2019.210875</p>
       <p class="text_column note"><a href="https://comfort.arup.com/" target="_blank">Visit project website</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/screen_cfd.png"><img src="images/screen_cfd_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="ac ow" data-formats="cpa">
+      <a href="images/screen_cfd.png"><img src="images/screen_cfd_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://doi.org/10.26868/25222708.2019.210880" target="_blank">
         <h4>Aeroacoustic fa&ccedil;ade noise validation: A comparison of CFD and wind tunnel tests</h4></a>
       <p class="tag">Conference Paper, 2019</p>
@@ -142,7 +237,8 @@
 				September 2-4, 2019 &bull;
 				DOI: 10.26868/25222708.2019.210880</p>
     </div>
-    <div class="thumbnail"> <a href="https://www.radiance-online.org/community/workshops/2019-new-york-ny/presentations/day2/11_Jones.pdf" target="_blank"><img src="images/GundInterior_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc cm" data-formats="cpr">
+      <a href="https://www.radiance-online.org/community/workshops/2019-new-york-ny/presentations/day2/11_Jones.pdf" target="_blank"><img src="images/GundInterior_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://www.radiance-online.org/community/workshops/2019-new-york-ny/presentations/day2/11_Jones.pdf" target="_blank">
         <h4>Better, faster, stronger: Super-fast glare analysis and real-time visualization</h4></a>
       <p class="tag">Conference Presentation, 2019</p>
@@ -153,7 +249,8 @@
       <p class="text_column note"><a href="https://www.radiance-online.org/community/workshops/2019-new-york-ny/audio/day2/11_Jones.mp4" target="_blank">Listen to presentation</a></p>
       <p class="text_column note"><a href="https://youtu.be/myeCbCxAfUo" target="_blank">Watch demonstration video</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/comfort.png"><img src="images/comfort_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc tc ow" data-formats="cpr">
+      <a href="images/comfort.png"><img src="images/comfort_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://www.radiance-online.org/community/workshops/2019-new-york-ny/audio/day3/25_Ramponi+Jones.mp4" target="_blank">
         <h4>Simulation for design of comfortable indoor and outdoor spaces</h4></a>
       <p class="tag">Conference Presentation, 2019</p>
@@ -163,7 +260,8 @@
 				August 21-23, 2019</p>
       <p class="text_column note"><a href="https://www.radiance-online.org/community/workshops/2019-new-york-ny/audio/day3/25_Ramponi+Jones.mp4" target="_blank">Listen to presentation</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/view_accelerad_diva.png"><img src="images/view_A_Accelerad_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm vc hci" data-formats="ja">
+      <a href="images/view_accelerad_diva.png"><img src="images/view_A_Accelerad_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://doi.org/10.1080/19401493.2018.1449889" target="_blank">
         <h4>Effects of real-time simulation feedback on design for visual comfort</h4></a>
       <p class="tag">Journal Article, 2019</p>
@@ -175,18 +273,21 @@
       <p class="text_column note">Special issue on building performance simulation and the user</p>
       <p class="text_column note"><a href="https://youtu.be/l5jNlNRUoTY" target="_blank">Watch webinar presentation</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/aeroacoustic.png"><img src="images/aeroacoustic_small.png" alt="Click here for full-size image" class="cards"/></a>
-     <!--<a href="https://www.ashrae.org/File%20Library/Conferences/Specialty%20Conferences/2018%20Building%20Performance%20Analysis%20Conference%20and%20SimBuild/Papers/C038.pdf" target="_blank">-->
-	 <a href="https://publications.ibpsa.org/conference/paper/?id=simbuild2018_C038" target="_blank">
+    <div class="thumbnail" data-topics="ac cm ow" data-formats="cpa">
+      <a href="images/aeroacoustic.png"><img src="images/aeroacoustic_small.png" alt="Click here for full-size image" class="cards"/></a>
+      <!--<a href="https://www.ashrae.org/File%20Library/Conferences/Specialty%20Conferences/2018%20Building%20Performance%20Analysis%20Conference%20and%20SimBuild/Papers/C038.pdf" target="_blank">-->
+	  <a href="https://doi.org/10.26868/25746308.2018.C038" target="_blank">
         <h4>Aeroacoustic fa&ccedil;ade noise: Predicting wind-induced noise from perforated facade panels</h4></a>
       <p class="tag">Conference Paper, 2018</p>
       <p class="text_column">Nathaniel L. Jones and Alexej Goehring &bull;
 				2018 Building Performance Analysis Conference and SimBuild &bull;
 				Chicago, Illinois &bull;
-				September 26-28, 2018</p>
+				September 26-28, 2018 &bull;
+				DOI: 10.26868/25746308.2018.C038</p>
       <p class="text_column note"><a href="https://ashraem.confex.com/ashraem/bpa18/videogateway.cgi/id/28207?recordingid=28207" target="_blank">Watch presentation</a> (requires <a href="https://ashraem.confex.com/ashraem/bpa18/meetingapp.cgi" target="_blank">login</a>) or <a href="https://ashraem.confex.com/recording/ashraem/bpa18/mp3/8250771/77fc01d34c356222fe21c945565b06f7/paper24755_1.mp3" target="_blank">audio</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/Stereo.PNG"><img src="images/Stereo_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc cm hci" data-formats="cpr">
+	  <a href="images/Stereo.PNG"><img src="images/Stereo_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://www.dropbox.com/sh/havj44rr42hunk6/AACR0FWPXFR-ev_TZvc_Qkt7a?dl=0&preview=Session1_2_Jones_DIVA_2017.pdf" target="_blank">
         <h4>From Radiance to real-time and virtual reality</h4></a>
       <p class="tag">Conference Presentation, 2017</p>
@@ -196,7 +297,8 @@
 				October 27, 2017</p>
       <p class="text_column note"><a href="https://youtu.be/WfVHIHMTXY0" target="_blank">Watch real-time video</a> and <a href="https://youtu.be/8ILSd5s5IsE" target="_blank">VR video</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/cbdm.png"><img src="images/cbdm_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm vc" data-formats="cpa">
+      <a href="images/cbdm.png"><img src="images/cbdm_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://doi.org/10.26868/25222708.2017.259" target="_blank">
         <h4>Speedup potential of climate-based daylight modelling on GPUs</h4></a>
       <p class="tag">Conference Paper, 2017</p>
@@ -206,7 +308,8 @@
 				August 7-9, 2017 &bull;
 				DOI: 10.26868/25222708.2017.259</p>
     </div>
-    <div class="thumbnail"> <a href="images/VR_user.jpg"><img src="images/VR_user_small.jpg" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm vc hci ow" data-formats="th">
+      <a href="images/VR_user.jpg"><img src="images/VR_user_small.jpg" alt="Click here for full-size image" class="cards"/></a>
       <a href="publications/Validated_Interactive_Daylighting_Analysis_for_Architectural_Design.pdf" target="_blank">
         <h4>Validated interactive daylighting analysis for architectural design</h4></a>
       <p class="tag">Thesis, 2017</p>
@@ -217,7 +320,8 @@
 				May 2017</p>
       <p class="text_column note"><a href="https://youtu.be/aUvymZXTPGo" target="_blank">Watch the defense</a></p>
     </div>
-    <div class="thumbnail"> <a href="publications/NESG2017_Poster.pdf"><img src="images/user_study_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc hci" data-formats="cpr">
+      <a href="publications/NESG2017_Poster.pdf"><img src="images/user_study_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="publications/NESG2017_Poster.pdf" target="_blank">
         <h4>Importance of real-time: The effect of latency in scientific visualization</h4></a>
       <p class="tag">Conference Poster, 2017</p>
@@ -226,7 +330,8 @@
 				Cambridge, Massachusetts &bull;
 				April 23, 2017</p>
     </div>
-    <div class="thumbnail"> <a href="images/ComfortTimeline.png"><img src="images/ComfortTimeline2_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm vc ow" data-formats="ja">
+      <a href="images/ComfortTimeline.png"><img src="images/ComfortTimeline2_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="http://dx.doi.org/10.1016/j.buildenv.2016.08.023" target="_blank">
         <h4>Experimental validation of ray tracing as a means of image-based visual discomfort prediction</h4></a>
       <p class="tag">Journal Article, 2017</p>
@@ -237,7 +342,8 @@
       <p class="text_column note">Special issue on advances in daylighting and visual comfort research</p>
       <p class="text_column note">2017 Best Paper Award from Building and Environment</p>
     </div>
-    <div class="thumbnail"> <a href="images/AcceleradRT.png"><img src="images/AcceleradRT_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm vc ow" data-formats="cpr">
+      <a href="images/AcceleradRT.png"><img src="images/AcceleradRT_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="http://www.solemma.net/img/Events/2016/DD2016_Jones.pdf" target="_blank">
         <h4>Speeding up daylighting design and glare prediction workflows with Accelerad</h4></a>
       <p class="tag">Conference Presentation, 2016</p>
@@ -247,7 +353,8 @@
 				September 30, 2016</p>
       <p class="text_column note"><a href="https://youtu.be/j0_-T106kRo" target="_blank">Watch demonstration video</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/path_trace.png"><img src="images/path_trace_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc hci" data-formats="cpa">
+      <a href="images/path_trace.png"><img src="images/path_trace_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="publications/1121-Jones01.pdf" target="_blank">
         <h4>Real-time visual comfort feedback for architectural design</h4></a>
       <p class="tag">Conference Paper, 2016</p>
@@ -256,8 +363,9 @@
 				Los Angeles, California &bull;
 				July 11-13, 2016</p>
     </div>
-    <div class="thumbnail"> <a href="images/nytimes.png"><img src="images/nytimes_small.png" alt="Click here for full-size image" class="cards"/></a>
-     <a href="http://ashraem.confex.com/ashraem/s16/webprogram/Paper20592.html" target="_blank">
+    <div class="thumbnail" data-topics="em cm hci" data-formats="cpr">
+      <a href="images/nytimes.png"><img src="images/nytimes_small.png" alt="Click here for full-size image" class="cards"/></a>
+      <a href="http://ashraem.confex.com/ashraem/s16/webprogram/Paper20592.html" target="_blank">
         <h4>Fast answers to complex problems for dummies</h4></a>
       <p class="tag">Conference Presentation, 2016</p>
       <p class="text_column">Nathaniel L. Jones &bull;
@@ -266,7 +374,8 @@
 				June 25-29, 2016</p>
       <p class="text_column note"><a href="http://ashraem.confex.com/ashraem/s16/videogateway.cgi/id/20943?recordingid=20943" target="_blank">Watch presentation</a> (requires <a href="http://www.ashrae.org/stlouisonline" target="_blank">login</a>) or <a href="http://ashraem.confex.com/recording/ashraem/s16/mp3/8250771/77fc01d34c356222fe21c945565b06f7/paper20592_1.mp3" target="_blank">audio</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/pmbic.png"><img src="images/pmbic_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc cm" data-formats="ja cpa">
+      <a href="images/pmbic.png"><img src="images/pmbic_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="http://onlinelibrary.wiley.com/doi/10.1111/cgf.12949/full" target="_blank">
         <h4>Parallel multiple-bounce irradiance caching</h4></a>
       <p class="tag">Journal Article, 2016</p>
@@ -279,7 +388,8 @@
 				Dublin, Ireland &bull;
 				June 22-24, 2016</p>
     </div>
-    <div class="thumbnail"> <a href="images/ml_1-9-9.250.jpg"><img src="images/ml_1-9-9.250_small.jpg" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc cm" data-formats="cpa">
+      <a href="images/ml_1-9-9.250.jpg"><img src="images/ml_1-9-9.250_small.jpg" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://doi.org/10.26868/25222708.2015.2461" target="_blank">
         <h4>Validation of GPU lighting simulation in naturally and artificially lit spaces</h4></a>
       <p class="tag">Conference Paper, 2015</p>
@@ -289,7 +399,8 @@
 				December 7-9, 2015 &bull;
 				DOI: 10.26868/25222708.2015.2461</p>
     </div>
-    <div class="thumbnail"> <a href="images/DaylightCoefficientGrid.png"><img src="images/DaylightCoefficientGrid_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc cm" data-formats="cpa">
+      <a href="images/DaylightCoefficientGrid.png"><img src="images/DaylightCoefficientGrid_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://doi.org/10.26868/25222708.2015.2462" target="_blank">
         <h4>Fast daylight coefficient calculation using graphics hardware</h4></a>
       <p class="tag">Conference Paper, 2015</p>
@@ -299,7 +410,8 @@
 				December 7-9, 2015 &bull;
 				DOI: 10.26868/25222708.2015.2462</p>
     </div>
-    <div class="thumbnail"> <a href="http://www.radiance-online.org/community/workshops/2015-philadelphia/presentations/day1/Jones_Accelerad.pdf" target="_blank"><img src="images/ambient_accuracy_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc cm" data-formats="cpr">
+      <a href="http://www.radiance-online.org/community/workshops/2015-philadelphia/presentations/day1/Jones_Accelerad.pdf" target="_blank"><img src="images/ambient_accuracy_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="http://www.radiance-online.org/community/workshops/2015-philadelphia/presentations/day1/Jones_Accelerad.pdf" target="_blank">
         <h4>GPU-enabled lighting simulation with Accelerad</h4></a>
       <p class="tag">Conference Presentation, 2015</p>
@@ -308,7 +420,8 @@
 				Philadelphia, Pennsylvania &bull;
 				August 17-19, 2015</p>
     </div>
-    <div class="thumbnail"> <a href="http://on-demand.gputechconf.com/gtc/2015/posters/GTC_2015_Rendering_Ray_Tracing_01_P5177_WEB.pdf"><img src="images/GTC_poster_small.png" alt="Click here for full-size poster" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc cm ow" data-formats="cpr">
+      <a href="http://on-demand.gputechconf.com/gtc/2015/posters/GTC_2015_Rendering_Ray_Tracing_01_P5177_WEB.pdf"><img src="images/GTC_poster_small.png" alt="Click here for full-size poster" class="cards"/></a>
       <a href="http://on-demand.gputechconf.com/gtc/2015/presentation/S5416_Nathaniel-Jones.pdf" target="_blank">
         <h4>Accelerad: Daylight simulation for architectural spaces using GPU ray tracing</h4></a>
       <p class="tag">Conference Presentation, 2015</p>
@@ -321,19 +434,22 @@
 				March 17-20, 2015</p>
       <p class="text_column note"><a href="http://on-demand.gputechconf.com/gtc/2015/video/S5416.html" target="_blank">Watch presentation</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/gund_fc.png"><img src="images/gund_fc_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc cm" data-formats="cpa">
+      <a href="images/gund_fc.png"><img src="images/gund_fc_small.png" alt="Click here for full-size image" class="cards"/></a>
       <!--<a href="https://www.ashrae.org/File%20Library/docLib/Events/ASHRAE-IPBSA-USA/Presentations/15_Jones.pdf" target="_blank">-->
       <!--<a href="http://mit.edu/sustainabledesignlab/publications/15_Jones.pdf" target="_blank">-->
-      <a href="https://publications.ibpsa.org/conference/paper/?id=simbuild2014_15" target="_blank">
+      <a href="https://doi.org/10.26868/25746308.2014.15" target="_blank">
         <h4>Irradiance caching for global illumination calculation on graphics hardware</h4></a>
       <p class="tag">Conference Paper, 2014</p>
       <p class="text_column">Nathaniel L. Jones and Christoph F. Reinhart &bull;
 				2014 ASHRAE/IBPSA-USA Building Simulation Conference &bull;
 				Atlanta, Georgia &bull;
-				September 10-12, 2014</p>
+				September 10-12, 2014 &bull;
+				DOI: 10.26868/25746308.2014.15</p>
       <p class="text_column note"><a href="http://ashraem.confex.com/ashraem/emc14/flvgateway.cgi/id/14585?recordingid=14585" target="_blank">Watch presentation</a> (requires <a href="https://www.ashrae.org/simulationonline" target="_blank">login</a>) or <a href="http://ashraem.confex.com/recording/ashraem/emc14/mp3/8250771/77fc01d34c356222fe21c945565b06f7/paper14642_0.mp3" target="_blank">audio</a></p>
     </div>
-    <div class="thumbnail"> <a href="images/rotating_large.png"><img src="images/rotating_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="vc cm" data-formats="cpa">
+      <a href="images/rotating_large.png"><img src="images/rotating_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://publications.ibpsa.org/conference/paper/?id=esim2014_4B_3" target="_blank">
         <h4>Physically based global illumination calculation using graphics hardware</h4></a>
       <p class="tag">Conference Paper, 2014</p>
@@ -342,7 +458,8 @@
 				Ottawa, Ontario, Canada &bull;
 				May 7-10, 2014</p>
     </div>
-    <div class="thumbnail"> <a href="images/Graph.png"><img src="images/Graph_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm em" data-formats="cpa">
+      <a href="images/Graph.png"><img src="images/Graph_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://doi.org/10.26868/25222708.2013.1027" target="_blank">
         <h4>Automated translation and thermal zoning of digital building models for energy analysis</h4></a>
       <p class="tag">Conference Paper, 2013</p>
@@ -352,7 +469,8 @@
 				August 26-28, 2013 &bull;
 				DOI: 10.26868/25222708.2013.1027</p>
     </div>
-    <div class="thumbnail"> <a href="images/Screens.jpg"><img src="images/ScreensSmall.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm em" data-formats="ja">
+      <a href="images/Screens.jpg"><img src="images/ScreensSmall.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="http://dx.doi.org/10.1016/j.enbuild.2012.11.026" target="_blank">
         <h4>Sustain: An experimental test bed for building energy simulation</h4></a>
       <p class="tag">Journal Article, 2013</p>
@@ -362,17 +480,20 @@
 				ISSN 0378-7788 &bull;
 				DOI: 10.1016/j.enbuild.2012.11.026</p>
     </div>
-    <div class="thumbnail"> <a href="images/YasRender.png"><img src="images/YasRenderSmall.png" alt="Click here for full-size image" class="cards"/></a>
-      <a href="https://publications.ibpsa.org/conference/paper/?id=simbuild2012_09b_3_Jones" target="_blank">
+    <div class="thumbnail" data-topics="cm em" data-formats="cpa">
+      <a href="images/YasRender.png"><img src="images/YasRenderSmall.png" alt="Click here for full-size image" class="cards"/></a>
+      <a href="https://doi.org/10.26868/30680611.2012.09b_3_Jones" target="_blank">
         <h4>Hardware accelerated computation of direct solar radiation through transparent shades and screens</h4></a>
       <p class="tag">Conference Paper, 2012</p>
       <p class="text_column">Nathaniel L. Jones and Donald P. Greenberg &bull;
 				5th National Conference of the International Building Performance Simulation Association-USA &bull;
 				Madison, Wisconsin &bull;
-				August 1-3, 2012</p>
+				August 1-3, 2012 &bull;
+				DOI: 10.26868/30680611.2012.09b_3_Jones</p>
       <!--<p class="text_column note"><a href="http://www.ibpsa.us/simbuild2012/Presentations/TS09b_3_Jones.pdf" target="_blank">View presentation</a></p>-->
     </div>
-    <div class="thumbnail"> <a href="images/20exploded.png"><img src="images/20explodedSmall.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm em" data-formats="cpa">
+      <a href="images/20exploded.png"><img src="images/20explodedSmall.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="http://dl.acm.org/citation.cfm?id=2339453.2339459" target="_blank">
         <h4>Automated translation of architectural models for energy simulation</h4></a>
       <p class="tag">Conference Paper, 2012</p>
@@ -382,7 +503,8 @@
 				March 26-28, 2012</p>
       <p class="text_column note">SimAUD 2012 Outstanding Paper Award</p>
     </div>
-    <div class="thumbnail"> <a href="images/Pixel_Counting_Obstruction.png"><img src="images/Pixel_Counting_Obstruction_Small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm em" data-formats="ja">
+      <a href="images/Pixel_Counting_Obstruction.png"><img src="images/Pixel_Counting_Obstruction_Small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="http://dx.doi.org/10.1080/19401493.2011.582154" target="_blank">
         <h4>Fast computer graphics techniques for calculating direct solar radiation on complex building surfaces</h4></a>
       <p class="tag">Journal Article, 2012</p>
@@ -392,21 +514,24 @@
 				June 26, 2011 &bull;
 				DOI: 10.1080/19401493.2011.582154</p>
     </div>
-    <div class="thumbnail"> <a href="images/NYTimesSite2.png"><img src="images/NYTimesSite2small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm em" data-formats="cpa">
+      <a href="images/NYTimesSite2.png"><img src="images/NYTimesSite2small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://publications.ibpsa.org/conference/paper/?id=bs2011_1271" target="_blank">
         <h4>Fast computation of incident solar radiation from preliminary to final building design</h4></a>
       <p class="tag">Conference Paper, 2011</p>
       <p class="text_column">Nathaniel L. Jones and Donald P. Greenberg &bull;
 				12th International Conference of the International Building Performance Simulation Association &bull;
 				Sydney, Australia &bull;
-				November 14-16, 2011</p>
+				November 14-16, 2011 &bull;
+				DOI: 10.26868/25222708.2011.1271</p>
       <p class="text_column note">BS2011 Award for Best Research Paper</p>
       <p class="text_column note">
 				Republished in <!--<a href="http://www.airah.org.au/imis15_prod/Content_Files/EcoLibrium/2012/September2012/2012_09_01.pdf" target="_blank">--><a href="http://www.airah.org.au/Web/Resources/Publications/Ecolibrium/AIRAH/Navigation/Publications/Ecolibrium2/EcoLibrium.aspx" target="_blank">EcoLibrium</a> (membership required) &bull;
 				September 2012 &bull;
 				Pages 44-53</p>
     </div>
-    <div class="thumbnail"> <a href="images/AnchorageSketch.jpg"><img src="images/AnchorageSketchSmall.jpg" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="cm em" data-formats="th">
+      <a href="images/AnchorageSketch.jpg"><img src="images/AnchorageSketchSmall.jpg" alt="Click here for full-size image" class="cards"/></a>
       <a href="publications/Architecture_as_a_Complex_Adaptive_System.pdf" target="_blank">
         <h4>Architecture as a complex adaptive system</h4></a>
       <p class="tag">Thesis, 2009</p>
@@ -416,7 +541,8 @@
 				Ithaca, New York &bull;
 				May 2009</p>
     </div>
-    <div class="thumbnail"> <a href="images/c25s70-80p10-11_xygw2.jpg"><img src="images/c25s70-80p10-11_xygw2_small.png" alt="Click here for full-size image" class="cards"/></a>
+    <div class="thumbnail" data-topics="other" data-formats="cpa">
+      <a href="images/c25s70-80p10-11_xygw2.jpg"><img src="images/c25s70-80p10-11_xygw2_small.png" alt="Click here for full-size image" class="cards"/></a>
       <a href="https://www.google.com/books/edition/Poromechanics_III_Biot_Centennial_1905_2/VHztj8pPqNEC?hl=en&gbpv=1&pg=PA795" target="_blank">
         <h4>Patterns of local displacements in shear bands in sands</h4></a>
       <p class="tag">Conference Paper, 2005</p>
@@ -447,17 +573,87 @@
     </div>
   </footer>
   <!-- Copyrights Section -->
-  <div class="copyright">&copy;2022 Nathaniel Jones
+  <div class="copyright">&copy;2026 Nathaniel Jones
   <br/>
-  Last updated 11/13/22</div>
+  Last updated 12/31/26</div>
 </div>
 <!-- Main Container Ends -->
 <!-- Masonry grid layout -->
 <script>
-  //var $gallery = $('.gallery').masonry({ itemSelector: '.thumbnail', });
-  //$gallery.imagesLoaded().progress( function() { $gallery.masonry('layout'); });
-  var grid = document.querySelector('.gallery');
-  imagesLoaded(grid, function(){ new Masonry( grid, { itemSelector: '.thumbnail' }); });
+const filterGroups = document.querySelectorAll('.filter-group');
+const cards = document.querySelectorAll('.thumbnail');
+const grid = document.querySelector('.gallery');
+
+// Get existing instance (works whether initialized via HTML or JS)
+const msnry = Masonry.data(grid) || new Masonry(grid, { itemSelector: '.thumbnail:not(.hidden)' });
+
+function syncSelectAllState(group) {
+  const selectAllCb = group.querySelector('input[data-select-all]');
+  if (!selectAllCb) return;
+
+  const itemCbs = Array.from(group.querySelectorAll('input[type="checkbox"]:not([data-select-all])'));
+  const checkedCount = itemCbs.filter(cb => cb.checked).length;
+
+  selectAllCb.checked = checkedCount === itemCbs.length;
+  selectAllCb.indeterminate = checkedCount > 0 && checkedCount < itemCbs.length;
+}
+
+function filterCards() {
+  // 1. Build an object of active values per dimension:
+  // e.g., { categories: ['design', 'dev'], difficulty: ['beginner'] }
+  const activeFilters = {};
+  filterGroups.forEach(group => {
+    const groupName = group.dataset.filterGroup;
+    activeFilters[groupName] = Array.from(group.querySelectorAll('input:checked'))
+      .map(cb => cb.value);
+  });
+
+  // 2. Check each card against EVERY filter dimension
+  cards.forEach(card => {
+    const matchesAllGroups = Object.entries(activeFilters).every(([groupName, selectedValues]) => {
+      const raw = (card.dataset[groupName] || '').trim();
+      const cardValues = raw ? raw.split(/\s+/) : [];
+      return cardValues.some(val => selectedValues.includes(val));
+    });
+
+    card.classList.toggle('hidden', !matchesAllGroups);
+  });
+
+  // Tell Masonry to only measure visible cards, then recalculate layout
+  msnry.options.itemSelector = '.thumbnail:not(.hidden)';
+  msnry.reloadItems();
+  msnry.layout();
+}
+
+// Wire up events per filter group
+filterGroups.forEach(group => {
+  const selectAllCb = group.querySelector('input[data-select-all]');
+  const itemCbs = group.querySelectorAll('input[type="checkbox"]:not([data-select-all])');
+
+  // Toggle all items in this group when "All" is clicked
+  if (selectAllCb) {
+    selectAllCb.addEventListener('change', () => {
+      itemCbs.forEach(cb => {
+        cb.checked = selectAllCb.checked;
+      });
+      selectAllCb.indeterminate = false;
+      filterCards();
+    });
+  }
+
+  // Update "All" state when any individual item is toggled
+  itemCbs.forEach(cb => {
+    cb.addEventListener('change', () => {
+      syncSelectAllState(group);
+      filterCards();
+    });
+  });
+
+  // Sync initial state on page load
+  syncSelectAllState(group);
+});
+
+filterCards();
 </script>
 </body>
 </html>
